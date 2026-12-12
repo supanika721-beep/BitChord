@@ -1,4 +1,4 @@
-name: Android Debug APK
+name: Debug APK
 
 # Builds the app the way the Check workflow does, with no secrets and no
 # signing key needed, and keeps the APK to download from the run page.
